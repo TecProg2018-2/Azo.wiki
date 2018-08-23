@@ -6,7 +6,7 @@
 
 [3. Commenting](#3-commenting)
 * [3.1 General](#31-general)
-* [3.2 Files](#32-Files)
+* [3.2 Files](#32-files)
 * [3.3 Classes](#33-classes)
 * [3.4 Routines](#34-routines)
 * [3.5 Variables](#35-variables)
@@ -33,12 +33,12 @@
 
 ## 1. Naming
 
-**1.1.** Use snake_case to name attributes.
+**1.1.** Use camelCase to name attributes.
 
 ``` C++
 
     // Good example
-    string student_name;
+    string studentName;
   
 
     // Bad example
@@ -46,18 +46,18 @@
 
 ```
 
-**1.2.** Use snake_case to name methods and parameters.
+**1.2.** Use camelCase to name methods and parameters.
 
 ``` C++
 
     // Good example
-    void set_student_name(int student_name) {
-        this.student_name = student_name;
+    void setStudentName(int studentName) {
+        this.studentName = studentName;
     }
 
     // Bad example
     void setstudentname(int studentname) {
-        this.studentName = studentname;
+        this.studentname = studentname;
     }
 ```
 
@@ -66,17 +66,16 @@
 ``` C++
 
     // Good example
-    void register_user(User user) {
-        UserDAO user_DAO = new UserDAO();
+    void registerUser(User user) {
+        UserDAO userDAO = new UserDAO();
 
-        user_DAO.save_user(user);
+        userDAO.saveUser(user);
     }
 
     // Bad example
-    void user_registration(User user) {
-        UserDAO user_DAO = new UserDAO();
-
-        user_DAO.save_user(user);
+    void userRegistration(User user) {
+        UserDAO userDAO = new UserDAO();
+        userDAO.saveUser(user);
     }
 
 ```
@@ -103,19 +102,19 @@
 ``` C++
 
     // Good example
-    string play_button_text;
+    string playButtonText;
 
     // Bad example
     Button pbt;
 
 ```
 
-**1.6.**  There must not be attributes named with a single character, like `a`, `b`, `c`. The only exception is `i` on loops.
+**1.6.**  There must not be attributes named with a single character, like `a`, `b`, `c`. The only exception is iterator`(ex: i)` on loops.
 
 ``` C++
 
     // Good example
-    Button play_button;
+    Button playButton;
 
     // Bad example
     Button b;
@@ -139,10 +138,10 @@
 ``` C++
 
     // Good example
-    string url_post = https://google/api/save;
+    string urlPost = https://google/api/save;
 
     // Bad example
-    string URL_post = https://google/api/save;
+    string URLPost = https://google/api/save;
 
 ```
 
@@ -156,13 +155,13 @@
 ``` C++
     
     // Good example
-    string get_student_name() {
-        return student_name;
+    string getStudentName() {
+        return studentName;
     }
 
     // Bad example
-    string get_student_name() {
-    return student_name;
+    string getStudentName() {
+    return studentName;
     }
 ```
 
@@ -171,23 +170,25 @@
 ``` C++
 
     // Good example
-    int img_flags = IMG_INIT_PNG;
+    int imgFlags = IMG_INIT_PNG;
 
     if (SDL_Init(SDL_INIT_VIDEO|SDL_INIT_AUDIO) < 0) {
-        throw_error("SDL_Init");
+        throwError("SDL_Init");
     }
 
-    if (!(IMG_Init(IMG_INIT_PNG) & img_flags)) {
-        throw_error("IMG_Init");
+    if (!(IMG_Init(IMG_INIT_PNG) & imgFlags)) {
+        throwError("IMG_Init");
+    } else {
+        doLikeThis();
     }
 
     // Bad example
-    int img_flags = IMG_INIT_PNG;
+    int imgFlags = IMG_INIT_PNG;
     if (SDL_Init(SDL_INIT_VIDEO|SDL_INIT_AUDIO) < 0) {
-        throw_error("SDL_Init");
+        throwError("SDL_Init");
     }
     if (!(IMG_Init(IMG_INIT_PNG) & img_flags)) {
-        throw_error("IMG_Init");
+        throwError("IMG_Init");
     }
 
 ```
@@ -233,12 +234,12 @@
 ``` C++
 
     // Good example
-    std::list<Group> get_class_groups() {
+    std::list<Group> getClassGroups() {
         return groups;
     }
 
     // Bad example
-    std::list<Group> get_class_groups()
+    std::list<Group> getClassGroups()
     {
         return groups;
     }
@@ -250,13 +251,13 @@
 ``` C++
     
     // Good example
-    void set_class_id_owner(int id_owner) {
-        this.id_owner = id_owner;
+    void setClassIdOwner(int idOwner) {
+        this.idOwner = idOwner;
     }
 
     // Bad example
-    void set_class_id_owner(int id_owner) {
-        this.id_owner=id_owner;
+    void setClassIdOwner(int idOwner) {
+        this.idOwner=idOwner;
     }
 
 ```
@@ -266,12 +267,12 @@
 ``` C++
 
     // Good example
-    void set_rate(int rate) {
+    void setRate(int rate) {
         this.rate = rate;
     }
 
     // Bad example
-    void set_rate  ( int rate ) {
+    void setRate  ( int rate ) {
         this.rate = rate;
     }
 
@@ -314,8 +315,7 @@
 
        if (loginUtility.hasUserLoggedIn()) {
            isUserLoggedIn = true;
-       }
-       else {
+       } else {
            isUserLoggedIn = false;
        }
         
@@ -327,10 +327,9 @@
        bool isUserLoggedIn = false;
        LoginUtility loginUtility.getInstance();
 
-       if (loginUtility.hasUserLoggedIn()){
+       if(loginUtility.hasUserLoggedIn()){
             isUserLoggedIn = true;
-       }
-       else{
+       } else{
             isUserLoggedIn = false;
        }
         
@@ -368,12 +367,12 @@
     
     // Good example
     // Create an component and add it to game class.
-    game.add_component(Component one);
+    game.addComponent(Component one);
 
 
     // Bad example
     // Cria um componente e adiciona a classe jogo.
-    game.add_component(Component one);
+    game.addComponent(Component one);
 
 ```
 
@@ -384,6 +383,10 @@
     // Good example
     // File: Game.cpp
     // Purpose: Contains methods to game class' management.
+    
+    /* This is a very, very, very, very, very, { ... }, 
+        long comment. 
+    */
 
     // Bad example
     /**
@@ -391,31 +394,9 @@
     *  Purpose: Contains methods to game class' management
     */
 ```
-
-
-### 3.2 Files
-**3.2.1.** Describe, in the beginning of a file, the license, purpose and the content of the file.
-
-``` C++
-
-    // Good example
-
-    /** 
-     * @file hitbox.hpp
-     * @brief Purpose: Contains methods to game class' management.
-     * 
-     * MIT License
-     * Copyright (c) 2017 MindScape
-     *
-     * https://github.com/TecProg2017-2/mindscape/blob/master/LICENSE.md
-     */
-
-    // Bad example
-    // VOID
-    
-```
-### 3.3 Classes
-**3.3.1.** There must be described the used approach, its limitations and application examples.
+ 
+### 3.2 Classes
+**3.2.1.** There must be described the used approach, its limitations and application examples.
 
 ``` C++
     // Good example
@@ -437,64 +418,67 @@
 ```
 
 
-**3.3.2.** Do not document implementation details on interface.
+**3.2.2.** Do not document implementation details on interface.
 
 ``` C++
+    // Bad Example
+    
     // TODO
+    // It's missing everything.
     
 ```
 
-### 3.4 Routines
-**3.4.1.** Must be above the method and close to it. In the first line, there must be a brief of the code explaining what the method does and, in the line below, why it is there.
+### 3.3 Routines
+**3.3.1.** Must be above the method and close to it. In the first line, there must be a brief of the code explaining what the method does and, in the line below, why it is there.
 
 ``` C++
 
     // Good example
     /**
-     * @brief Resumo do código(oque esse método faz no contexto do jogo.  
+     * @brief Resumo do código(o que esse método faz no contexto do jogo).  
      * 
      * Porque.
      *  
      * @param player ahgsdjahsd.
      * @param x ahsgdkasjd.
-     * @return descrever o retorno ( se a função for void descreva como "void") .
+     * @return descrever o retorno (se a função for void descreva como "void") .
      */ 
-    int move_x(Player player, int x); 
+    int moveX(Player player, int x); 
 
     // Bad example
-    int move_x(Player player, int x); 
+    int moveX(Player player, int x); 
 
 ```
 
 
-### 3.5 Variables
-**3.5.1.** If a piece of the code is extremely complicated or there has been an error before, there must be a single-line comment, preceded by a space, clarifying the situation.
+### 3.4 Variables
+**3.4.1.** If a piece of the code is extremely complicated or there has been an error before, there must be a single-line comment, preceded by a space, clarifying the situation.
 ```C++
     // Good example
-    int insert_pos = 0;  /**< Integer. Position to insert element in sorted part of array. */
+    int insertPos = 0;  /**< Integer. Position to insert element in sorted part of array. */
 
     // Bad example
-    int insert_pos = 0; 
+    int insertPos = 0; 
 ````
 
-### 3.6 Pargraphs
-**3.6.1.** In case of a block of code, document, with single or double lined comment, its intention.
+### 3.5 Paragraphs
+**3.5.1.** In case of a block of code, document, with single or double lined comment, its intention.
 ```C++
     // Good example
     
-    /* Swap the roots. */  
+    // Swap the roots. 
     oldRoot = root[0];
     root[0] = root[1];
     root[1] = oldRoot;
 
-    // Bad example
+    // Bad example.
     oldRoot = root[0];
     root[0] = root[1];
     root[1] = oldRoot;
 ```
 
-### 3.7 Control Structures
-**3.7.1.** There can be comments that clarify the decision condition and a brief of its results.
+### 3.6 Control Structures
+**3.6.1.** There can be comments that clarify the decision condition and a brief of its results.
 ```C++
     // Good example
     if (*inputString != END_OF_STRING) {
@@ -510,13 +494,12 @@
     
 ```
 
-### 3.8 Individual Lines
+### 3.7 Individual Lines
 
-**3.8.1.**  Comment individual lines.
+**3.7.1.**  Comment individual lines.
 ```C++
     // Good example
     if (*inputString != END_OF_STRING) {
-    /* Read past comma and subsequent blanks to get to the next input field */
         inputString++; /* Increments size of string*/
 
         while ((*inputString == ' ') && (*inputString != END_OF_STRING)) {
@@ -527,7 +510,6 @@
    
     // Bad example
     if (*inputString != END_OF_STRING) {
-    /* Read past comma and subsequent blanks to get to the next input field */
         inputString++;
 
         while ((*inputString == ' ') && (*inputString != END_OF_STRING)) {
