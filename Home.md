@@ -1,4 +1,4 @@
-# MindScape
+# The Azo
 ## Técnicas De Programação
 <p align="justify">Repositório referente a disciplina de tecprog da turma 2/2018 que possui como objetivo aplicar boas práticas de programação e projeto por meio da otimização de programas e análise de desempenho sobre o jogo The Azo por alunos da Universidade de Brasília.
 
