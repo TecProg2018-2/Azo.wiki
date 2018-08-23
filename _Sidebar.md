@@ -1,4 +1,4 @@
-* **Políticas**
+* **Policies**
   * [Branches](https://github.com/TecProg2018-2/Azo/wiki/Branches)
   * [Commits](https://github.com/TecProg2018-2/Azo/wiki/Commits)
   * [Issue](https://github.com/TecProg2018-2/Azo/wiki/Issues)
