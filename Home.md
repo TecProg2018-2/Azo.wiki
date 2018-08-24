@@ -2,7 +2,7 @@
 ## Técnicas De Programação
 <p align="justify">Repositório referente a disciplina de tecprog da turma 2/2018 que possui como objetivo aplicar boas práticas de programação e projeto por meio da otimização de programas e análise de desempenho sobre o jogo The Azo por alunos da Universidade de Brasília.
 
-[![]()]()
+[![](https://uploaddeimagens.com.br/images/001/576/087/full/Captura_de_tela_de_2018-08-24_10-24-16.png?1535117070)](https://uploaddeimagens.com.br/images/001/576/087/full/Captura_de_tela_de_2018-08-24_10-24-16.png?1535117070)
 
 <p align="justify"> O repositório oficial The Azo encontra-se disponível no link: <a href="https://github.com/TheAzoTeam/Azo">https://github.com/TheAzoTeam/Azo</a>
 
