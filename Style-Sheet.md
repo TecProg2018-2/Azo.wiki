@@ -525,15 +525,18 @@
 
     // Good example
 
-    /** 
-     * @file code_component.cpp
-     * @brief Purpose: Contains all the methods related to code components.
-     * 
-     * GPL v3.0 License
-     * Copyright (c) 2017 Azo
-     *
-     * https://github.com/TecProg2018-2/Azo/blob/master/LICENSE.md
-   */
+    /*************************************
+    @file game_object.hpp
+    @brief Purpose: Contains the Game Object class declaration.
+
+    GPL v3.0 License
+    Copyright (c) 2017 Azo
+
+    Notice: TheAzo, TheAzoTeam
+    https://github.com/TecProg2018-2/Azo
+
+    This file implements the main game object component its declaration and state.
+    *************************************/
 
     // Bad example
     // VOID
