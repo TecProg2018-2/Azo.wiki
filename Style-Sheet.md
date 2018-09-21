@@ -6,13 +6,13 @@
 
 [3. Commenting](#3-commenting)
 * [3.1 General](#31-general)
-* [3.2 Files](#32-files)
-* [3.3 Classes](#33-classes)
-* [3.4 Routines](#34-routines)
-* [3.5 Variables](#35-variables)
-* [3.6 Paragraphs](#36-paragraphs)
-* [3.7 Control Structures](#37-control-structures)
-* [3.8 Individual Lines](#38-individual-lines)
+* [3.2 Classes](#32-classes)
+* [3.3 Routines](#33-routines)
+* [3.4 Variables](#34-variables)
+* [3.5 Paragraphs](#35-paragraphs)
+* [3.6 Control Structures](#36-control-structures)
+* [3.7 Individual Lines](#37-individual-lines)
+* [3.8 Files](#38-files)
 
 [4. Best Practices](#4-best-practices)
 
@@ -516,6 +516,27 @@
             inputString++;
         }
     } 
+    
+```
+### 3.8 Files
+**3.8.1.** Describe, in the beginning of a file, the license, purpose and the content of the file.
+
+``` C++
+
+    // Good example
+
+    /** 
+     * @file code_component.cpp
+     * @brief Purpose: Contains all the methods related to code components.
+     * 
+     * GPL v3.0 License
+     * Copyright (c) 2017 Azo
+     *
+     * https://github.com/TecProg2018-2/Azo/blob/master/LICENSE.md
+   */
+
+    // Bad example
+    // VOID
     
 ```
 
